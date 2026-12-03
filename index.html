@@ -3,218 +3,404 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Multi-Minutka — links</title>
+  <title>Multi-Minutka</title>
   <meta name="description" content="Multi-Minutka: 3D pet cartoons, personal stories, music and gift picks. Link in bio for Instagram @multi.minutka.">
-  <meta name="theme-color" content="#1A141C">
+  <meta name="theme-color" content="#0C0B10">
+  <meta property="og:title" content="Multi-Minutka">
+  <meta property="og:description" content="3D pet cartoons, personal stories and music.">
+  <meta property="og:image" content="https://muhamedanovildus1-rgb.github.io/img/hero.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://muhamedanovildus1-rgb.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #1A141C;
-      --bg2: #241C28;
-      --card: #2C2332;
-      --ink: #F7F1E8;
-      --muted: #C9B8C4;
-      --gold: #F4C15D;
-      --coral: #FF8A5B;
-      --mint: #7EE0C6;
-      --line: rgba(247,241,232,.12);
+      --bg: #0C0B10;
+      --card: #16141C;
+      --card-2: #1C1923;
+      --cream: #F3EDE3;
+      --muted: #A9A093;
+      --gold: #C9A56A;
+      --gold-2: #E8D5A8;
+      --line: rgba(243, 237, 227, .10);
+      --shadow: 0 18px 40px rgba(0,0,0,.35);
+      --radius: 22px;
+      --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
     }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); color: var(--cream); }
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Armenian", sans-serif;
+      font-family: var(--font);
       line-height: 1.45;
-      min-height: 100vh;
-      background:
-        radial-gradient(1200px 500px at 50% -10%, rgba(244,193,93,.18), transparent 60%),
-        radial-gradient(800px 400px at 100% 20%, rgba(255,138,91,.08), transparent 50%),
-        var(--bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-    .wrap { width: min(560px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 64px; }
-    header { text-align: center; margin-bottom: 22px; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+
+    .hero {
+      position: relative;
+      height: 58vh;
+      min-height: 420px;
+      max-height: 560px;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: 50% 62%;
+      transform: scale(1.02);
+    }
+    .hero::after {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, rgba(12,11,16,.18) 0%, rgba(12,11,16,0) 28%, rgba(12,11,16,.55) 70%, var(--bg) 100%);
+    }
     .lang {
-      display: inline-flex; gap: 4px; background: var(--bg2);
-      border: 1px solid var(--line); border-radius: 999px; padding: 3px;
-      margin-bottom: 16px;
+      position: absolute; top: calc(14px + env(safe-area-inset-top)); right: 16px; z-index: 3;
+      display: flex; gap: 2px;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(12,11,16,.42);
+      border: 1px solid rgba(243,237,227,.16);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
     }
     .lang button {
-      appearance: none; border: 0; background: transparent; color: var(--muted);
-      font: 600 13px/1 system-ui, sans-serif; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+      appearance: none; border: 0; background: transparent;
+      color: var(--muted); font: 600 11px/1 var(--font);
+      letter-spacing: .12em; padding: 8px 11px; border-radius: 999px; cursor: pointer;
     }
-    .lang button[aria-pressed="true"] { background: var(--gold); color: #1A141C; }
-    .logo { width: 64px; height: 64px; margin: 0 auto 10px; display: block; }
-    h1 { font-size: 1.55rem; letter-spacing: .02em; margin: 0 0 6px; }
-    .tag { color: var(--muted); margin: 0; font-size: .95rem; }
-    h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .14em; color: var(--gold); margin: 26px 0 10px; }
-    .card, a.btn {
-      display: block; text-decoration: none; color: inherit;
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 18px; padding: 16px 16px 15px;
+    .lang button[aria-pressed="true"] { color: var(--bg); background: var(--gold-2); }
+
+    .wrap { width: min(430px, 100%); margin: 0 auto; padding: 0 20px 72px; }
+    .identity {
+      position: relative;
+      z-index: 2;
+      margin-top: -64px;
+      text-align: center;
     }
-    a.btn { margin: 0 0 10px; transition: transform .12s ease, border-color .12s ease; }
-    a.btn:hover, a.btn:focus-visible { transform: translateY(-1px); border-color: rgba(244,193,93,.45); outline: none; }
-    a.btn:active { transform: translateY(0); }
-    .btn .kicker { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--mint); font-weight: 700; }
-    .btn h3 { margin: 4px 0 4px; font-size: 1.05rem; }
-    .btn p { margin: 0; color: var(--muted); font-size: .92rem; }
-    .row { display: flex; align-items: flex-start; gap: 12px; }
-    .ico { flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; background: #3A2F42; }
-    .grid { display: grid; gap: 10px; }
-    .gift { padding: 14px 16px; }
-    .gift .price { color: var(--gold); font-weight: 700; font-size: .95rem; margin-top: 4px; }
-    .note { color: var(--muted); font-size: .88rem; background: var(--bg2); border-radius: 14px; padding: 12px 14px; margin: 0 0 12px; }
-    .mark { font-size: .75rem; color: var(--coral); margin-top: 6px; }
-    footer { margin-top: 32px; color: var(--muted); font-size: .8rem; text-align: center; }
-    footer a { color: var(--gold); }
+    .avatar {
+      width: 92px; height: 92px; margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(160deg, var(--gold-2), var(--gold) 45%, #7a5a2e);
+      box-shadow: var(--shadow);
+    }
+    .avatar img {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--bg);
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 2.05rem;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin: 0 0 8px;
+    }
+    .tag { color: var(--muted); font-size: .92rem; font-weight: 400; }
+
+    .sec { margin-top: 34px; }
+    .sec-title {
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 12px 2px;
+    }
+    .note {
+      color: var(--muted);
+      font-size: .8rem;
+      line-height: 1.5;
+      margin: -4px 2px 14px;
+    }
+
+    .card, .mini, .gift, .slim {
+      display: block;
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+    }
+    .card { margin-bottom: 12px; }
+    .card:hover, .gift:hover, .slim:hover,
+    .card:focus-visible, .gift:focus-visible, .slim:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(201,165,106,.45);
+      box-shadow: var(--shadow);
+      outline: none;
+    }
+    .media { overflow: hidden; background: #111; }
+    .card .media { aspect-ratio: 5 / 4; }
+    .card.music .media { aspect-ratio: 1 / 1; }
+    .media img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+    .card:hover .media img, .gift:hover .media img { transform: scale(1.05); }
+
+    .body { padding: 16px 16px 18px; }
+    .kicker {
+      display: block;
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .body h3, .slim h3, .gift h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.22rem;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0 0 6px;
+    }
+    .body p, .slim p { color: var(--muted); font-size: .88rem; margin: 0; }
+
+    .slim {
+      display: flex; align-items: center; gap: 14px;
+      padding: 14px 16px; margin-bottom: 10px;
+    }
+    .slim-ico {
+      flex: 0 0 44px; width: 44px; height: 44px; border-radius: 14px;
+      display: grid; place-items: center;
+      background: var(--card-2);
+      border: 1px solid var(--line);
+    }
+    .slim-ico svg { width: 20px; height: 20px; stroke: var(--gold-2); fill: none; stroke-width: 1.6; }
+    .slim h3 { font-size: 1.05rem; margin: 0 0 3px; }
+    .chev { margin-left: auto; color: var(--gold); opacity: .7; font-size: 1.1rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .gift .media { aspect-ratio: 1 / 1; }
+    .gift .body { padding: 11px 12px 13px; }
+    .gift h3 {
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: .82rem;
+      letter-spacing: 0;
+      line-height: 1.3;
+      margin: 0 0 6px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 2.15em;
+    }
+    .price { color: var(--gold-2); font-weight: 700; font-size: .84rem; }
+    .mark { margin-top: 4px; font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: .75rem;
+      line-height: 1.6;
+    }
+    footer a { color: var(--gold-2); text-decoration: none; border-bottom: 1px solid rgba(201,165,106,.35); }
+
     [data-show="ru"] .en, [data-show="en"] .ru { display: none; }
-    .hidden { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+      .card:hover .media img { transform: none; }
+    }
   </style>
 </head>
 <body>
+  <header class="hero">
+    <img src="img/hero.jpg" width="780" height="1040" alt="Multi-Minutka characters">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+    </div>
+  </header>
+
   <div class="wrap" data-show="en">
-    <header>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
-      </div>
-      <img class="logo" src="favicon.svg" alt="">
+    <div class="identity">
+      <div class="avatar"><img src="img/avatar.jpg" width="160" height="160" alt="Multi-Minutka"></div>
       <h1>Multi-Minutka</h1>
       <p class="tag en">AI cartoons, 3D pets and cozy stories. Age 12+.</p>
       <p class="tag ru">Мультики, 3D-питомцы и уютные истории. 12+.</p>
-    </header>
+    </div>
 
-    <h2 class="en">Studio bots</h2>
-    <h2 class="ru">Боты студии</h2>
+    <section class="sec">
+      <h2 class="sec-title en">Studio</h2>
+      <h2 class="sec-title ru">Студия</h2>
 
-    <a class="btn" data-id="artbot" href="https://t.me/MultiMinutkaArtBot?start=src_ig_bio">
-      <div class="row">
-        <div class="ico">🐱</div>
-        <div>
-          <div class="kicker">@MultiMinutkaArtBot</div>
-          <h3 class="en">3D cartoon of your pet</h3>
+      <a class="card" data-id="artbot" href="https://t.me/MultiMinutkaArtBot?start=src_ig_bio">
+        <div class="media"><img src="img/bot-art.jpg" width="800" height="640" alt=""></div>
+        <div class="body">
+          <span class="kicker">@MultiMinutkaArtBot</span>
+          <h3 class="en">A 3D cartoon of your pet</h3>
           <h3 class="ru">3D-мультяшка из фото питомца</h3>
-          <p class="en">Send a photo — we keep the markings and turn them into a Multi-Minutka character. Also: a personal illustrated story with a child’s name. Payment: Telegram Stars (works worldwide).</p>
-          <p class="ru">Пришли фото — сохраняем окрас и делаем персонажа Мульти-Минутки. Ещё: сказка с именем ребёнка. Оплата: Telegram Stars (работают из-за рубежа).</p>
+          <p class="en">Send a photo — we keep the markings and turn them into a Multi-Minutka character. Also: a personal illustrated story with a child’s name. Payment: Telegram Stars, worldwide.</p>
+          <p class="ru">Пришли фото — сохраняем окрас и делаем персонажа Мульти-Минутки. Ещё: сказка с именем ребёнка. Оплата: Telegram Stars, работают из-за рубежа.</p>
         </div>
-      </div>
-    </a>
+      </a>
 
-    <a class="btn" data-id="iphonebot" href="https://t.me/iPhoneneirobot?start=ig_bio">
-      <div class="row">
-        <div class="ico">📱</div>
+      <a class="slim" data-id="iphonebot" href="https://t.me/iPhoneneirobot?start=ig_bio">
+        <div class="slim-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 19.5h2"/></svg>
+        </div>
         <div>
-          <div class="kicker">@iPhoneneirobot</div>
+          <span class="kicker">@iPhoneneirobot</span>
           <h3 class="en">AI courses on your phone</h3>
           <h3 class="ru">Курсы по нейросетям с телефона</h3>
-          <p class="en">Courses are in Russian: iPhone AI tools and working with international AI services. Payment: Telegram Stars (works worldwide).</p>
-          <p class="ru">Курсы на русском: нейросети с iPhone и зарубежные сервисы. Оплата: Telegram Stars (работают из-за рубежа) или перевод по инструкции в боте.</p>
+          <p class="en">Courses in Russian. Payment: Telegram Stars, worldwide.</p>
+          <p class="ru">Курсы на русском. Оплата: Telegram Stars или перевод по инструкции в боте.</p>
         </div>
-      </div>
-    </a>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+    </section>
 
-    <h2 class="en">Music</h2>
-    <h2 class="ru">Музыка</h2>
-    <a class="btn" data-id="music" href="https://band.link/doAZO">
-      <div class="row">
-        <div class="ico">🎵</div>
-        <div>
-          <div class="kicker">KAI &amp; NOVA · NOVA TISHE</div>
+    <section class="sec">
+      <h2 class="sec-title en">Music</h2>
+      <h2 class="sec-title ru">Музыка</h2>
+      <a class="card music" data-id="music" href="https://band.link/doAZO">
+        <div class="media"><img src="img/music.jpg" width="800" height="800" alt="KAI &amp; NOVA"></div>
+        <div class="body">
+          <span class="kicker">KAI &amp; NOVA · NOVA TISHE</span>
           <h3 class="en">Listen on your platform</h3>
           <h3 class="ru">Слушать на своей площадке</h3>
           <p class="en">Official tracks — Spotify, Apple Music, YouTube Music and others.</p>
           <p class="ru">Официальные треки — Spotify, Apple Music, YouTube Music и другие.</p>
         </div>
+      </a>
+    </section>
+
+    <section class="sec">
+      <h2 class="sec-title en">Gift picks</h2>
+      <h2 class="sec-title ru">Подборки подарков</h2>
+      <p class="note en">International shop links (AliExpress via Admitad) will appear here as soon as the program is approved. Until then we only list partner links we already have — they go to Yandex Market and ship mainly in Russia / CIS.</p>
+      <p class="note ru">Зарубежные витрины (AliExpress через Admitad) появятся здесь сразу после одобрения программы. Сейчас — только уже выданные партнёрские ссылки на Яндекс Маркет.</p>
+
+      <div class="grid">
+        <a class="gift" data-id="gift_cosmonaut" href="https://market.yandex.ru/cc/BXX6u2">
+          <div class="media"><img src="img/g-cosmonaut.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">Astronaut night projector</h3>
+            <h3 class="ru">Проектор-ночник «Космонавт»</h3>
+            <div class="price">1 285 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_advent" href="https://market.yandex.ru/cc/BXX5TM">
+          <div class="media"><img src="img/g-advent.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">Advent calendar with a projector flashlight</h3>
+            <h3 class="ru">Адвент-календарь с проектором-фонариком</h3>
+            <div class="price">501 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_lantern" href="https://market.yandex.ru/cc/BXX3x8">
+          <div class="media"><img src="img/g-lantern.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">Snow lantern with lights and music</h3>
+            <h3 class="ru">Фонарь с эффектом снега и музыкой</h3>
+            <div class="price">1 154 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_lantern2" href="https://market.yandex.ru/cc/BXX4sM">
+          <div class="media"><img src="img/g-lantern2.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">Compact snow lantern</h3>
+            <h3 class="ru">Фонарь со снегом, компактный</h3>
+            <div class="price">842 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_dedmoroz" href="https://market.yandex.ru/cc/BXX5hm">
+          <div class="media"><img src="img/g-dedmoroz.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">Father Frost on skis, 17&nbsp;cm</h3>
+            <h3 class="ru">Дед Мороз на лыжах, 17 см</h3>
+            <div class="price">560 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_wreath" href="https://market.yandex.ru/cc/BXX4Qz">
+          <div class="media"><img src="img/g-wreath.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">“Winter Magic” wreath</h3>
+            <h3 class="ru">Венок «Зимнее волшебство»</h3>
+            <div class="price">538 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_tree" href="https://market.yandex.ru/cc/BXX6Rq">
+          <div class="media"><img src="img/g-tree.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">“Rainbow” frosted tree, 90 cm</h3>
+            <h3 class="ru">Ёлка с инеем «Радуга», 90 см</h3>
+            <div class="price">562 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
+        <a class="gift" data-id="gift_garland" href="https://market.yandex.ru/cc/BXX7Fr">
+          <div class="media"><img src="img/g-garland.jpg" width="480" height="480" alt=""></div>
+          <div class="body">
+            <h3 class="en">LED curtain, 3×3&nbsp;m</h3>
+            <h3 class="ru">Гирлянда «Роса», 3×3&nbsp;м</h3>
+            <div class="price">671 ₽</div>
+            <div class="mark en">Partner link</div>
+            <div class="mark ru">Партнёрская ссылка</div>
+          </div>
+        </a>
       </div>
-    </a>
+    </section>
 
-    <h2 class="en">Gift picks</h2>
-    <h2 class="ru">Подборки подарков</h2>
-    <p class="note en">International shop links (AliExpress via Admitad) will appear here as soon as the program is approved. Until then we only list partner links we already have — they go to Yandex Market and ship mainly in Russia / CIS.</p>
-    <p class="note ru">Зарубежные витрины (AliExpress через Admitad) появятся здесь сразу после одобрения программы. Сейчас — только уже выданные партнёрские ссылки на Яндекс Маркет.</p>
-
-    <div class="grid">
-      <a class="btn gift" data-id="gift_cosmonaut" href="https://market.yandex.ru/cc/BXX6u2">
-        <h3 class="en">Astronaut night projector</h3>
-        <h3 class="ru">Проектор-ночник «Космонавт»</h3>
-        <div class="price">1 285 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_advent" href="https://market.yandex.ru/cc/BXX5TM">
-        <h3 class="en">Advent calendar with a projector flashlight</h3>
-        <h3 class="ru">Адвент-календарь с проектором-фонариком</h3>
-        <div class="price">501 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_lantern" href="https://market.yandex.ru/cc/BXX3x8">
-        <h3 class="en">Snow lantern with lights and music</h3>
-        <h3 class="ru">Фонарь с эффектом снега и музыкой</h3>
-        <div class="price">1 154 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_lantern2" href="https://market.yandex.ru/cc/BXX4sM">
-        <h3 class="en">Compact snow lantern</h3>
-        <h3 class="ru">Фонарь со снегом, компактный</h3>
-        <div class="price">842 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_dedmoroz" href="https://market.yandex.ru/cc/BXX5hm">
-        <h3 class="en">Father Frost on skis, 17 cm</h3>
-        <h3 class="ru">Дед Мороз на лыжах, 17 см</h3>
-        <div class="price">560 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_wreath" href="https://market.yandex.ru/cc/BXX4Qz">
-        <h3 class="en">“Winter Magic” wreath</h3>
-        <h3 class="ru">Венок «Зимнее волшебство»</h3>
-        <div class="price">538 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_tree" href="https://market.yandex.ru/cc/BXX6Rq">
-        <h3 class="en">“Rainbow” frosted tree, 90 cm</h3>
-        <h3 class="ru">Ёлка с инеем «Радуга», 90 см</h3>
-        <div class="price">562 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-      <a class="btn gift" data-id="gift_garland" href="https://market.yandex.ru/cc/BXX7Fr">
-        <h3 class="en">LED curtain lights, 3×3 m</h3>
-        <h3 class="ru">Гирлянда-занавес «Роса» 3×3 м</h3>
-        <div class="price">671 ₽</div>
-        <div class="mark en">Partner link · Yandex Market</div>
-        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
-      </a>
-    </div>
-
-    <h2 class="en">Support the studio</h2>
-    <h2 class="ru">Поддержать студию</h2>
-    <a class="btn" data-id="donate_stars" href="https://t.me/Multiminutkabot">
-      <div class="row">
-        <div class="ico">⭐</div>
+    <section class="sec">
+      <h2 class="sec-title en">Support the studio</h2>
+      <h2 class="sec-title ru">Поддержать студию</h2>
+      <a class="slim" data-id="donate_stars" href="https://t.me/Multiminutkabot">
+        <div class="slim-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path fill="#E8D5A8" stroke="none" d="M12 3.4l2.1 6.4H21l-5.4 3.9 2.1 6.4L12 16.2 6.3 20.1l2.1-6.4L3 9.8h6.9z"/></svg>
+        </div>
         <div>
-          <h3 class="en">Telegram Stars</h3>
-          <h3 class="ru">Telegram Stars</h3>
+          <h3>Telegram Stars</h3>
           <p class="en">Open the bot and send /donate. Stars work worldwide inside Telegram. No card details on this page.</p>
           <p class="ru">Открой бота и отправь /donate. Звёзды работают из любой страны внутри Telegram. Реквизиты карт на этой странице не публикуем.</p>
         </div>
-      </div>
-    </a>
-    <a class="btn" data-id="donate_boosty" href="https://boosty.to/usoljboy">
-      <div class="row">
-        <div class="ico">💛</div>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+      <a class="slim" data-id="donate_boosty" href="https://boosty.to/usoljboy">
+        <div class="slim-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path fill="#E8D5A8" stroke="none" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        </div>
         <div>
           <h3>Boosty</h3>
           <p class="en">Support the studio on the existing Boosty page.</p>
           <p class="ru">Поддержать студию на уже существующей странице Boosty.</p>
         </div>
-      </div>
-    </a>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+    </section>
 
     <footer>
       <p class="en">Some gift links are partner links: we may earn a commission if you buy, at no extra cost to you.</p>
@@ -222,6 +408,7 @@
       <p>Instagram: <a href="https://www.instagram.com/multi.minutka">multi.minutka</a> · 12+</p>
     </footer>
   </div>
+
   <script>
     const NS = "multiminutka";
     const UTM = { utm_source: "instagram", utm_medium: "linkinbio", utm_campaign: "multiminutka" };
