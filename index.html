@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Multi-Minutka — links</title>
+  <meta name="description" content="Multi-Minutka: 3D pet cartoons, personal stories, music and gift picks. Link in bio for Instagram @multi.minutka.">
+  <meta name="theme-color" content="#1A141C">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://muhamedanovildus1-rgb.github.io/">
+  <style>
+    :root {
+      --bg: #1A141C;
+      --bg2: #241C28;
+      --card: #2C2332;
+      --ink: #F7F1E8;
+      --muted: #C9B8C4;
+      --gold: #F4C15D;
+      --coral: #FF8A5B;
+      --mint: #7EE0C6;
+      --line: rgba(247,241,232,.12);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Armenian", sans-serif;
+      line-height: 1.45;
+      min-height: 100vh;
+      background:
+        radial-gradient(1200px 500px at 50% -10%, rgba(244,193,93,.18), transparent 60%),
+        radial-gradient(800px 400px at 100% 20%, rgba(255,138,91,.08), transparent 50%),
+        var(--bg);
+    }
+    .wrap { width: min(560px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 64px; }
+    header { text-align: center; margin-bottom: 22px; }
+    .lang {
+      display: inline-flex; gap: 4px; background: var(--bg2);
+      border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+      margin-bottom: 16px;
+    }
+    .lang button {
+      appearance: none; border: 0; background: transparent; color: var(--muted);
+      font: 600 13px/1 system-ui, sans-serif; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] { background: var(--gold); color: #1A141C; }
+    .logo { width: 64px; height: 64px; margin: 0 auto 10px; display: block; }
+    h1 { font-size: 1.55rem; letter-spacing: .02em; margin: 0 0 6px; }
+    .tag { color: var(--muted); margin: 0; font-size: .95rem; }
+    h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .14em; color: var(--gold); margin: 26px 0 10px; }
+    .card, a.btn {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 16px 16px 15px;
+    }
+    a.btn { margin: 0 0 10px; transition: transform .12s ease, border-color .12s ease; }
+    a.btn:hover, a.btn:focus-visible { transform: translateY(-1px); border-color: rgba(244,193,93,.45); outline: none; }
+    a.btn:active { transform: translateY(0); }
+    .btn .kicker { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--mint); font-weight: 700; }
+    .btn h3 { margin: 4px 0 4px; font-size: 1.05rem; }
+    .btn p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .row { display: flex; align-items: flex-start; gap: 12px; }
+    .ico { flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; background: #3A2F42; }
+    .grid { display: grid; gap: 10px; }
+    .gift { padding: 14px 16px; }
+    .gift .price { color: var(--gold); font-weight: 700; font-size: .95rem; margin-top: 4px; }
+    .note { color: var(--muted); font-size: .88rem; background: var(--bg2); border-radius: 14px; padding: 12px 14px; margin: 0 0 12px; }
+    .mark { font-size: .75rem; color: var(--coral); margin-top: 6px; }
+    footer { margin-top: 32px; color: var(--muted); font-size: .8rem; text-align: center; }
+    footer a { color: var(--gold); }
+    [data-show="ru"] .en, [data-show="en"] .ru { display: none; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-show="en">
+    <header>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <img class="logo" src="favicon.svg" alt="">
+      <h1>Multi-Minutka</h1>
+      <p class="tag en">AI cartoons, 3D pets and cozy stories. Age 12+.</p>
+      <p class="tag ru">Мультики, 3D-питомцы и уютные истории. 12+.</p>
+    </header>
+
+    <h2 class="en">Studio bots</h2>
+    <h2 class="ru">Боты студии</h2>
+
+    <a class="btn" data-id="artbot" href="https://t.me/MultiMinutkaArtBot?start=src_ig_bio">
+      <div class="row">
+        <div class="ico">🐱</div>
+        <div>
+          <div class="kicker">@MultiMinutkaArtBot</div>
+          <h3 class="en">3D cartoon of your pet</h3>
+          <h3 class="ru">3D-мультяшка из фото питомца</h3>
+          <p class="en">Send a photo — we keep the markings and turn them into a Multi-Minutka character. Also: a personal illustrated story with a child’s name. Payment: Telegram Stars (works worldwide).</p>
+          <p class="ru">Пришли фото — сохраняем окрас и делаем персонажа Мульти-Минутки. Ещё: сказка с именем ребёнка. Оплата: Telegram Stars (работают из-за рубежа).</p>
+        </div>
+      </div>
+    </a>
+
+    <a class="btn" data-id="iphonebot" href="https://t.me/iPhoneneirobot?start=ig_bio">
+      <div class="row">
+        <div class="ico">📱</div>
+        <div>
+          <div class="kicker">@iPhoneneirobot</div>
+          <h3 class="en">AI courses on your phone</h3>
+          <h3 class="ru">Курсы по нейросетям с телефона</h3>
+          <p class="en">Courses are in Russian: iPhone AI tools and working with international AI services. Payment: Telegram Stars (works worldwide).</p>
+          <p class="ru">Курсы на русском: нейросети с iPhone и зарубежные сервисы. Оплата: Telegram Stars (работают из-за рубежа) или перевод по инструкции в боте.</p>
+        </div>
+      </div>
+    </a>
+
+    <h2 class="en">Music</h2>
+    <h2 class="ru">Музыка</h2>
+    <a class="btn" data-id="music" href="https://band.link/doAZO">
+      <div class="row">
+        <div class="ico">🎵</div>
+        <div>
+          <div class="kicker">KAI &amp; NOVA · NOVA TISHE</div>
+          <h3 class="en">Listen on your platform</h3>
+          <h3 class="ru">Слушать на своей площадке</h3>
+          <p class="en">Official tracks — Spotify, Apple Music, YouTube Music and others.</p>
+          <p class="ru">Официальные треки — Spotify, Apple Music, YouTube Music и другие.</p>
+        </div>
+      </div>
+    </a>
+
+    <h2 class="en">Gift picks</h2>
+    <h2 class="ru">Подборки подарков</h2>
+    <p class="note en">International shop links (AliExpress via Admitad) will appear here as soon as the program is approved. Until then we only list partner links we already have — they go to Yandex Market and ship mainly in Russia / CIS.</p>
+    <p class="note ru">Зарубежные витрины (AliExpress через Admitad) появятся здесь сразу после одобрения программы. Сейчас — только уже выданные партнёрские ссылки на Яндекс Маркет.</p>
+
+    <div class="grid">
+      <a class="btn gift" data-id="gift_cosmonaut" href="https://market.yandex.ru/cc/BXX6u2">
+        <h3 class="en">Astronaut night projector</h3>
+        <h3 class="ru">Проектор-ночник «Космонавт»</h3>
+        <div class="price">1 285 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_advent" href="https://market.yandex.ru/cc/BXX5TM">
+        <h3 class="en">Advent calendar with a projector flashlight</h3>
+        <h3 class="ru">Адвент-календарь с проектором-фонариком</h3>
+        <div class="price">501 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_lantern" href="https://market.yandex.ru/cc/BXX3x8">
+        <h3 class="en">Snow lantern with lights and music</h3>
+        <h3 class="ru">Фонарь с эффектом снега и музыкой</h3>
+        <div class="price">1 154 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_lantern2" href="https://market.yandex.ru/cc/BXX4sM">
+        <h3 class="en">Compact snow lantern</h3>
+        <h3 class="ru">Фонарь со снегом, компактный</h3>
+        <div class="price">842 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_dedmoroz" href="https://market.yandex.ru/cc/BXX5hm">
+        <h3 class="en">Father Frost on skis, 17 cm</h3>
+        <h3 class="ru">Дед Мороз на лыжах, 17 см</h3>
+        <div class="price">560 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_wreath" href="https://market.yandex.ru/cc/BXX4Qz">
+        <h3 class="en">“Winter Magic” wreath</h3>
+        <h3 class="ru">Венок «Зимнее волшебство»</h3>
+        <div class="price">538 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_tree" href="https://market.yandex.ru/cc/BXX6Rq">
+        <h3 class="en">“Rainbow” frosted tree, 90 cm</h3>
+        <h3 class="ru">Ёлка с инеем «Радуга», 90 см</h3>
+        <div class="price">562 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+      <a class="btn gift" data-id="gift_garland" href="https://market.yandex.ru/cc/BXX7Fr">
+        <h3 class="en">LED curtain lights, 3×3 m</h3>
+        <h3 class="ru">Гирлянда-занавес «Роса» 3×3 м</h3>
+        <div class="price">671 ₽</div>
+        <div class="mark en">Partner link · Yandex Market</div>
+        <div class="mark ru">Партнёрская ссылка · Яндекс Маркет</div>
+      </a>
+    </div>
+
+    <h2 class="en">Support the studio</h2>
+    <h2 class="ru">Поддержать студию</h2>
+    <a class="btn" data-id="donate_stars" href="https://t.me/Multiminutkabot">
+      <div class="row">
+        <div class="ico">⭐</div>
+        <div>
+          <h3 class="en">Telegram Stars</h3>
+          <h3 class="ru">Telegram Stars</h3>
+          <p class="en">Open the bot and send /donate. Stars work worldwide inside Telegram. No card details on this page.</p>
+          <p class="ru">Открой бота и отправь /donate. Звёзды работают из любой страны внутри Telegram. Реквизиты карт на этой странице не публикуем.</p>
+        </div>
+      </div>
+    </a>
+    <a class="btn" data-id="donate_boosty" href="https://boosty.to/usoljboy">
+      <div class="row">
+        <div class="ico">💛</div>
+        <div>
+          <h3>Boosty</h3>
+          <p class="en">Support the studio on the existing Boosty page.</p>
+          <p class="ru">Поддержать студию на уже существующей странице Boosty.</p>
+        </div>
+      </div>
+    </a>
+
+    <footer>
+      <p class="en">Some gift links are partner links: we may earn a commission if you buy, at no extra cost to you.</p>
+      <p class="ru">Часть ссылок на подарки — партнёрские: мы можем получить комиссию за покупку, для вас цена не меняется.</p>
+      <p>Instagram: <a href="https://www.instagram.com/multi.minutka">multi.minutka</a> · 12+</p>
+    </footer>
+  </div>
+  <script>
+    const NS = "multiminutka";
+    const UTM = { utm_source: "instagram", utm_medium: "linkinbio", utm_campaign: "multiminutka" };
+    const wrap = document.querySelector(".wrap");
+    const noUtmHosts = new Set(["t.me", "telegram.me", "www.telegram.me", "market.yandex.ru"]);
+
+    function setLang(lang) {
+      const v = lang === "ru" ? "ru" : "en";
+      wrap.setAttribute("data-show", v);
+      document.documentElement.lang = v;
+      document.querySelectorAll(".lang button").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.dataset.lang === v));
+      });
+      try { localStorage.setItem("mm_lang", v); } catch (e) {}
+    }
+    document.querySelectorAll(".lang button").forEach((b) => {
+      b.addEventListener("click", () => setLang(b.dataset.lang));
+    });
+    const params = new URLSearchParams(location.search);
+    const saved = (() => { try { return localStorage.getItem("mm_lang"); } catch (e) { return null; } })();
+    if (params.get("lang") === "ru" || params.get("lang") === "en") setLang(params.get("lang"));
+    else if (saved) setLang(saved);
+    else if ((navigator.language || "").toLowerCase().startsWith("ru")) setLang("ru");
+    else setLang("en");
+
+    function hit(id) {
+      const key = encodeURIComponent(id || "unknown");
+      const url = "https://abacus.jasoncameron.dev/hit/" + encodeURIComponent(NS) + "/" + key;
+      try { navigator.sendBeacon(url); } catch (e) {}
+      const img = new Image();
+      img.src = url + "?t=" + Date.now();
+    }
+    function decorate(href, id) {
+      try {
+        const u = new URL(href, location.href);
+        if (noUtmHosts.has(u.hostname)) return href;
+        Object.entries(UTM).forEach(([k, v]) => u.searchParams.set(k, v));
+        u.searchParams.set("utm_content", id || "link");
+        return u.toString();
+      } catch (e) { return href; }
+    }
+    hit("pageview");
+    document.querySelectorAll("a[data-id]").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        const id = a.getAttribute("data-id");
+        hit(id);
+        const next = decorate(a.href, id);
+        if (next !== a.href) {
+          e.preventDefault();
+          window.setTimeout(() => { location.href = next; }, 60);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

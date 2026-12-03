@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Minutka — click stats</title>
+  <style>
+    body{font-family:system-ui,sans-serif;background:#1A141C;color:#F7F1E8;margin:0;padding:24px}
+    h1{font-size:1.2rem} table{border-collapse:collapse;width:min(560px,100%)}
+    th,td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(247,241,232,.12)}
+    .n{font-variant-numeric:tabular-nums;text-align:right}
+    a{color:#F4C15D}
+  </style>
+</head>
+<body>
+  <h1>Click counters · campaign <code>multiminutka</code></h1>
+  <p>Anonymous totals from the public counter. Opens without a login.</p>
+  <table>
+    <thead><tr><th>Key</th><th class="n">Clicks</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="2">Loading…</td></tr></tbody>
+  </table>
+  <p><a href="./">Back to the page</a></p>
+  <script>
+    const NS = "multiminutka";
+    const keys = ["pageview","artbot","iphonebot","music","gift_cosmonaut","gift_advent","gift_lantern","gift_lantern2","gift_dedmoroz","gift_wreath","gift_tree","gift_garland","donate_stars","donate_boosty"];
+    async function count(key) {
+      const u = "https://abacus.jasoncameron.dev/get/" + encodeURIComponent(NS) + "/" + encodeURIComponent(key);
+      try {
+        const r = await fetch(u, { cache: "no-store" });
+        if (!r.ok) return 0;
+        const j = await r.json();
+        return (j && (j.value ?? j.count)) || 0;
+      } catch (e) { return "—"; }
+    }
+    (async () => {
+      const rows = [];
+      for (const k of keys) rows.push([k, await count(k)]);
+      const tb = document.getElementById("rows");
+      tb.innerHTML = rows.map(([k,v]) => `<tr><td>${k}</td><td class="n">${v}</td></tr>`).join("");
+    })();
+  </script>
+</body>
+</html>

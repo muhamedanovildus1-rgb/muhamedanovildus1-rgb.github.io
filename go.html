@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Minutka</title>
+  <meta name="robots" content="noindex">
+  <style>body{font-family:system-ui,sans-serif;background:#1A141C;color:#F7F1E8;display:grid;place-items:center;min-height:100vh;margin:0}p{opacity:.7}</style>
+</head>
+<body>
+  <p>Opening the link…</p>
+  <script>
+    const NS = "multiminutka";
+    const UTM = { utm_source: "instagram", utm_medium: "linkinbio", utm_campaign: "multiminutka" };
+    const noUtmHosts = new Set(["t.me", "telegram.me", "www.telegram.me", "market.yandex.ru"]);
+    const q = new URLSearchParams(location.search);
+    const id = q.get("id") || "go";
+    let target = q.get("u") || q.get("url") || "/";
+    try {
+      const u = new URL(target, location.href);
+      if (!noUtmHosts.has(u.hostname) && u.protocol.startsWith("http")) {
+        Object.entries(UTM).forEach(([k, v]) => u.searchParams.set(k, v));
+        u.searchParams.set("utm_content", id);
+        target = u.toString();
+      } else { target = u.href; }
+    } catch (e) { target = "/"; }
+    const url = "https://abacus.jasoncameron.dev/hit/" + encodeURIComponent(NS) + "/" + encodeURIComponent(id);
+    try { navigator.sendBeacon(url); } catch (e) {}
+    const img = new Image();
+    img.src = url + "?t=" + Date.now();
+    setTimeout(() => { location.replace(target); }, 80);
+  </script>
+</body>
+</html>
